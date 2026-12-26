@@ -11,9 +11,9 @@
     "check": "tsc --noEmit && vitest run"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "5.20261119.1",
-    "typescript": "7.0.2",
-    "vitest": "5.1.1",
-    "wrangler": "4.165.0"
+    "@cloudflare/workers-types": "5.20261217.1",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2",
+    "wrangler": "4.177.0"
   }
 }
